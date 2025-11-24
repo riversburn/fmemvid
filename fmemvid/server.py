@@ -427,6 +427,7 @@ def initialize_tools():
         from fmemvid.handlers import design_system
         from fmemvid.handlers import package_discovery
         from fmemvid.handlers import feature_generation
+        from fmemvid.handlers import preview
         from fmemvid.core import widget_tracking
         from fmemvid.core import visual_editor
 
